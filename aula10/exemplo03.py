@@ -1,19 +1,6 @@
 import random
 import subprocess
-
-def doubleit(x):
-    res = x * 2
-    return res
-
-def tripleit(x):
-    res = x * 3
-    return res
-
-def squareit(x):
-    res = x ** 2
-    return res
-
-# valor = float(input('Insira valor: '))
+from auxiliar.funcoes import doubleit, tripleit, squareit
 
 subprocess.run('cls', shell=True)
 valor = random.randint(1, 99)
